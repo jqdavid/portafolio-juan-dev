@@ -1,0 +1,48 @@
+---
+const personalImageAlt = "JV"
+const urlImage = "https://media.licdn.com/dms/image/v2/D4E03AQEQd-OWTFVF-w/profile-displayphoto-shrink_200_200/B4EZTyzzCnHcAY-/0/1739240452996?e=1772064000&v=beta&t=LPXuvEF5JwTY0Y38_e5wz48DUwztqFaPpQ7uNp0HPWo"
+import LinkedInIcon from "../icons/LinkedIn.astro"
+import SocialPill from "../components/SocialPill.astro"
+import GitHub from "../icons/GitHub.astro"
+---
+
+<div class="max-w-xl">
+  <div class="flex gap-4 mb-4">
+    <img
+      class="rounded-full shadow-lg size-16"
+      src={urlImage}
+      alt={personalImageAlt}
+      loading="lazy"
+    />
+    <a
+      href="https://www.linkedin.com/in/juan-david-qui%C3%B1onez-ceron-175764177/"
+      target="_blank"
+      rel="noopener"
+      class="flex items-center transition md:justify-center md:hover:scale-105"
+    >
+    </a>
+  </div>
+  <h1
+    class="text-4xl font-bold tracking-tight text-gray-800 sm:text-5xl dark:text-white"
+  >
+    Hola, soy Juan David
+  </h1>
+  <p
+    class="mt-6 text-xl text-gray-800 dark:[&>strong]:text-yellow-200 [&>strong]:text-yellow-500 [&>strong]:font-semibold dark:text-gray-300"
+  >
+    +3 años de experiencia. <strong
+      >Ingeniero de Software especializado en el sector bancario y financiero</strong
+    > de Cali, Colombia 🇨🇴. Apasionado por crear experiencias digitales excepcionales
+    y soluciones innovadoras con Angular y tecnologías frontend modernas.
+  </p>
+  <nav class="flex flex-wrap gap-4 mt-8">
+    <SocialPill href="https://github.com/jqdavid">
+      <GitHub class="size-4" />
+      GitHub
+    </SocialPill>
+    <SocialPill href="https://www.linkedin.com/in/juan-david-qui%C3%B1onez-ceron-175764177/">
+      <LinkedInIcon class="size-4" />
+      LinkedIn
+    </SocialPill>
+  </nav>
+</div>

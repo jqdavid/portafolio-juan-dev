@@ -1,0 +1,39 @@
+---
+import ExperienceItem from "./ExperienceItem.astro"
+const EXPERIENCE = [
+  {
+    date: "feb. 2025 - actualidad",
+    title: "Frontend Developer",
+    company: "PRAGMA",
+    description:
+      "Desarrollador frontend en el sector financiero, trabajando con Angular y Microfrontends. Implementación de mejoras en la plataforma de banca digital, enfocado en experiencia de usuario y rendimiento.",
+    link: "https://pragma.com",
+  },
+  {
+    date: "ago. 2024 - ene. 2025",
+    title: "Frontend Developer",
+    company: "PersonalSoft",
+    description:
+      "Desarrollador frontend en Angular para aplicaciones web. Participación en proyectos remotos, colaborando en equipos multidisciplinarios y mejorando procesos de desarrollo.",
+    link: "https://www.personalsoft.com/",
+  },
+  {
+    date: "jun. 2021 - ago. 2024",
+    title: "Frontend Developer",
+    company: "VIVE TU",
+    description:
+      "Desarrollo e implementación de metodologías en Angular, colaborando estrechamente con el cliente. Enfoque principal en mejorar la experiencia del usuario y la calidad del software.",
+    link: "https://www.vivetu.com/",
+  },
+]
+---
+
+<ol class="relative mt-16">
+  {
+    EXPERIENCE.map((experience) => (
+      <li class="">
+        <ExperienceItem {...experience} />
+      </li>
+    ))
+  }
+</ol>
